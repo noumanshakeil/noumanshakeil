@@ -18,6 +18,20 @@
 
 ---
 
+<!-- OPEN-SOURCE:START -->
+
+## Open source
+
+| Project | Contribution | PR | Status |
+|---------|--------------|----|--------|
+| **[AWS · SAM CLI](https://github.com/aws/aws-sam-cli)** | Make packaged ZIP files reproducible by writing entries in a stable order | [#9583](https://github.com/aws/aws-sam-cli/pull/9583) | In review |
+| **[Meta · ThreatExchange](https://github.com/meta/ThreatExchange)** | Treat non-malicious reactions as negative opinions on shared indicators | [#2181](https://github.com/meta/ThreatExchange/pull/2181) | In review |
+| **[AWS · Serverless Application Model](https://github.com/aws/serverless-application-model)** | Allow DynamoDB CRUD permissions to target a specific AWS region | [#4082](https://github.com/aws/serverless-application-model/pull/4082) | In review |
+
+---
+
+<!-- OPEN-SOURCE:END -->
+
 ## Who I am
 
 I build AI people can actually run — offline-first products, agent systems, retrieval pipelines, and vision stacks. Not notebook demos. Things that ship.

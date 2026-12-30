@@ -1,0 +1,38 @@
+name: update open source contributions
+on:
+  schedule:
+    - cron: "42 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-open-source
+  cancel-in-progress: false
+jobs:
+  open-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test open source generator
+        run: python -m unittest discover -s scripts -p "test_update_open_source.py"
+      - name: Update open source section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Used only to exclude organizations the profile owner belongs to.
+          MEMBERSHIP_TOKEN: ${{ secrets.STATS_PAT }}
+        run: python scripts/update_open_source.py
+      - name: Commit if changed
+        run: |
+          git config user.name "Muhammad Nouman Shakeel"
+          git config user.email "236772471+noumanshakeil@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Open source section unchanged"
+          else
+            git commit -m "chore: update open source contributions"
+            git pull --rebase origin main
+            git push
+          fi
