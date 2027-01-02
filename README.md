@@ -30,6 +30,9 @@
 | **[Meta · ThreatExchange](https://github.com/meta/ThreatExchange)** | Treat non-malicious reactions as negative opinions on shared indicators | [#2181](https://github.com/meta/ThreatExchange/pull/2181) | Merged |
 | **[AWS · Serverless Application Model](https://github.com/aws/serverless-application-model)** | Allow DynamoDB CRUD permissions to target a specific AWS region | [#4082](https://github.com/aws/serverless-application-model/pull/4082) | In review |
 | **[Microsoft · typespec](https://github.com/microsoft/typespec)** | Preserve resource keys for merge-patch bodies | [#12969](https://github.com/microsoft/typespec/pull/12969) | In review |
+| **[anthropics · s5cmd](https://github.com/anthropics/s5cmd)** | Honor --sse-kms-encryption-context in pipe | [#45](https://github.com/anthropics/s5cmd/pull/45) | In review |
+| **[hashicorp · nomad-autoscaler](https://github.com/hashicorp/nomad-autoscaler)** | Plugins/target: apply gRPC timeout to Scale calls | [#1381](https://github.com/hashicorp/nomad-autoscaler/pull/1381) | In review |
+| **[AWS · chalice](https://github.com/aws/chalice)** | Add CORS headers to HTTP middleware responses | [#2228](https://github.com/aws/chalice/pull/2228) | In review |
 
 ---
 
